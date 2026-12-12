@@ -12,7 +12,7 @@
     Always looking to collaborate on interesting <b>Telegram Bots</b> and <b>APIs</b>.
   </p>
 
-  <a href="mailto:inbox@hellfiredevil.ru">
+  <a href="mailto:inbox@irisxdr.ru">
     <img src="https://img.shields.io/badge/Email-inbox%40hellfiredevil.ru-blue?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
 </div>
